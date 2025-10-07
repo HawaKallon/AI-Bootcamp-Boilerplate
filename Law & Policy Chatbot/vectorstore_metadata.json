@@ -1,8 +1,8 @@
 {
-  "files_hash": "3fbb4e5f08dc978c2695159c90b0a08a",
+  "files_hash": "cade691e3870ac77c0ab4fe5dc6ff9c0",
   "num_pdfs": 4,
-  "num_urls": 2,
-  "num_chunks": 728,
-  "last_build": "2025-10-03T13:05:36.533661",
+  "num_urls": 3,
+  "num_chunks": 731,
+  "last_build": "2025-10-07T15:28:14.131903",
   "vectorstore_path": "SL_Laws_faiss"
 }
